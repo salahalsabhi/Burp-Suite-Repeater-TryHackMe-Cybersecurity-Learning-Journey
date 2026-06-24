@@ -168,7 +168,7 @@ Difficulty: Easy–Medium
 Focus Areas: Web Application Security, HTTP Manipulation, SQL Injection, Burp Suite
 ---
 
-LinkedIN: [
+LinkedIN: [https://www.linkedin.com/feed/update/urn:li:activity:7475473683642388480/]
 
 X: [https://x.com/charisma1385/status/2069705844350939167]
 
